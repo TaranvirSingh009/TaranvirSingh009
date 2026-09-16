@@ -53,17 +53,7 @@ I enjoy breaking down complex challenges into logical solutions and continuously
 
 🔗 https://leetcode.com/u/taranvirsingh009/
 
----
 
-## 📊 GitHub Analytics
-
-![](https://github-readme-stats.vercel.app/api?username=TaranvirSingh009&theme=dark&hide_border=false&count_private=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=TaranvirSingh009&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TaranvirSingh009&theme=dark&layout=compact)
-
----
 
 ## 🧩 Developer Mindset
 
