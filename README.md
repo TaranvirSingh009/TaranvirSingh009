@@ -55,8 +55,6 @@ I enjoy breaking down complex challenges into logical solutions and continuously
 
 ---
 
-
-
 ## 📊 GitHub Analytics
 
 ![](https://github-readme-stats.vercel.app/api?username=TaranvirSingh009&theme=dark&hide_border=false&count_private=true)
