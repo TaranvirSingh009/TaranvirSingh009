@@ -55,12 +55,7 @@ I enjoy breaking down complex challenges into logical solutions and continuously
 
 ---
 
-### 🟢 GeeksforGeeks
-![](https://geeks-for-geeks-stats-card.vercel.app/?username=taranvirsuxjq)
 
-🔗 https://www.geeksforgeeks.org/user/taranvirsuxjq/
-
----
 
 ## 📊 GitHub Analytics
 
