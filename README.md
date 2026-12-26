@@ -123,6 +123,10 @@ taranvir = {
 
 [![My Kaggle lab](./kaggle-card.svg)](https://www.kaggle.com/taranvirsingh000009)
 
+### 🏅 My Kaggle Badges
+
+<a href="https://www.kaggle.com/taranvirsingh000009"><img src="./kaggle-badges.png" width="100%" alt="12 Kaggle badges earned by Taranvir Singh" /></a>
+
 </div>
 
 </div>
