@@ -99,6 +99,8 @@ taranvir = {
  
 🟢 https://www.geeksforgeeks.org/profile/taranvirsuxjq
  
+</div>
+ 
 ---
  
 ## 📊 GitHub Contribution Graph
@@ -117,19 +119,31 @@ taranvir = {
  
 ---
  
-## 🧪 Kaggle Lab
+## 🔥 LeetCode Badges
  
 <div align="center">
  
-[![My Kaggle lab](./kaggle-card.svg)](https://www.kaggle.com/taranvirsingh000009)
+<a href="https://leetcode.com/u/taranvirsingh009/"><img src="./leetcode-milestones.png" width="100%" alt="LeetCode submission day and annual badges" /></a>
  
-[![Explore my Kaggle](https://img.shields.io/badge/Explore_my_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/taranvirsingh000009)
+<a href="https://leetcode.com/u/taranvirsingh009/"><img src="./leetcode-daily.png" width="100%" alt="18 LeetCode daily challenge badges from June 2025 to November 2026" /></a>
  
-### 🏅 My Kaggle Badges
+<br/><br/>
+ 
+[![Explore my LeetCode](https://img.shields.io/badge/Explore_my_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
+ 
+</div>
+ 
+---
+ 
+## 🏅 Kaggle
+ 
+<div align="center">
  
 <a href="https://www.kaggle.com/taranvirsingh000009"><img src="./kaggle-badges.png" width="100%" alt="12 Kaggle badges earned by Taranvir Singh" /></a>
  
-</div>
+<br/><br/>
+ 
+[![Explore my Kaggle](https://img.shields.io/badge/Explore_my_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/taranvirsingh000009)
  
 </div>
  
