@@ -139,6 +139,14 @@ taranvir = {
 
 <div align="center">
 
+<a href="https://taranvirsingh009.github.io/TaranvirSingh009/play.html"><img src="./assets/play.svg" width="100%" alt="Play Sand Serpent, my snake game" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
 ⭐ **If you like my work, consider starring my repositories!**
 
 <img src="./assets/footer.svg" width="100%" alt="May your builds pass and your road be kind" />

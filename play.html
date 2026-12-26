@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sand serpent: a snake game</title>
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(#050818,#2a1d4a 60%,#a8485a) fixed;color:#ffe9b8;font-family:Palatino,Georgia,serif;text-align:center}
+h1{margin:0}canvas{width:min(92vw,60vh,480px);border:3px solid #c99a4b;border-radius:12px;background:#120e24;touch-action:none}p{margin:0}
+.pad{display:grid;grid-template-columns:repeat(3,64px);gap:6px}button{height:48px;font-size:20px;background:#1d1636;color:#ffd27a;border:1px solid #c99a4b;border-radius:8px}a{color:#ffd27a}</style></head><body>
+<h1>Sand serpent</h1><p id="s" aria-live="polite"></p><canvas id="c" width="400" height="400"></canvas>
+<p>Arrow keys, WASD, swipe or the buttons. Space restarts.</p>
+<div class="pad"><span></span><button data-d="0,-1" aria-label="Up">▲</button><span></span><button data-d="-1,0" aria-label="Left">◀</button><button data-d="0,1" aria-label="Down">▼</button><button data-d="1,0" aria-label="Right">▶</button></div>
+<a href="https://github.com/TaranvirSingh009">Back to my profile</a>
+<script>
+const x=document.getElementById('c').getContext('2d'),info=document.getElementById('s'),N=20;
+let snake,dir,next,food,score,over,started,best=0;
+try{best=+localStorage.getItem('best')||0}catch(e){}
+function reset(){snake=[[10,10],[9,10],[8,10]];dir=next=[1,0];score=0;over=started=false;place();draw()}
+function place(){do food=[Math.random()*N|0,Math.random()*N|0];while(snake.some(p=>p[0]==food[0]&&p[1]==food[1]))}
+function turn(a,b){if(over){reset();return}if(a!=-dir[0]||b!=-dir[1]){next=[a,b];started=true}}
+function step(){if(!started||over)return;dir=next;const h=[snake[0][0]+dir[0],snake[0][1]+dir[1]],eat=h[0]==food[0]&&h[1]==food[1];
+if(!eat)snake.pop();
+if(h[0]<0||h[1]<0||h[0]>=N||h[1]>=N||snake.some(p=>p[0]==h[0]&&p[1]==h[1])){over=true;draw();return}
+snake.unshift(h);if(eat){score++;if(score>best){best=score;try{localStorage.setItem('best',best)}catch(e){}}place()}draw()}
+function draw(){x.clearRect(0,0,400,400);
+x.fillStyle='#fff1bd';x.shadowColor='#ffb457';x.shadowBlur=18;x.beginPath();x.arc(food[0]*20+10,food[1]*20+10,7,0,7);x.fill();x.shadowBlur=0;
+snake.forEach((p,i)=>{x.fillStyle=i?`hsl(30 75% ${60-Math.min(i,25)}%)`:'#ffd27a';x.fillRect(p[0]*20+1,p[1]*20+1,18,18)});
+info.textContent=`Score ${score}, best ${best}`+(over?'. The sands claim you. Press to retry.':started?'':'. Press a direction to start.')}
+const keys={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0],w:[0,-1],s:[0,1],a:[-1,0],d:[1,0]};
+addEventListener('keydown',e=>{if(e.key==' '){e.preventDefault();reset();return}const k=keys[e.key]||keys[e.key.toLowerCase()];if(k){e.preventDefault();turn(...k)}});
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>turn(...b.dataset.d.split(',').map(Number)));
+let t;const c=x.canvas;c.onpointerdown=e=>t=[e.clientX,e.clientY];c.onpointerup=e=>{if(!t)return;const a=e.clientX-t[0],b=e.clientY-t[1];if(Math.max(Math.abs(a),Math.abs(b))<15){if(over)reset();return}Math.abs(a)>Math.abs(b)?turn(Math.sign(a),0):turn(0,Math.sign(b))};
+reset();setInterval(step,120);
+</script></body></html>
