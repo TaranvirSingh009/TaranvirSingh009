@@ -19,7 +19,7 @@
 
 <img src="./assets/about.svg" width="100%" alt="The traveller" />
 
-I'm a **B.Tech Computer Science (AI & ML)** student at **Chitkara University**, graduating in **2028**, with a **9.37 CGPA**.
+I'm a **B.Tech Computer Science (AI & ML)** student at **Chitkara University**, graduating in **2028**, with a **9+ CGPA**.
 
 I like taking a problem from raw data through feature engineering, training and evaluation to a working, interpretable result. My **MERN** experience lets me turn that work into end-to-end applications.
 
