@@ -17,7 +17,7 @@
  
 ---
  
-## 🧠 About Me
+<h2 align="center">🧠 About Me</h2>
  
 I'm a **B.Tech Computer Science (AI & ML)** student at **Chitkara University**, graduating in **2028**, with a **9.37 CGPA**.
  
@@ -34,7 +34,9 @@ taranvir = {
  
 ---
  
-## 🛠 Tech Stack
+<h2 align="center">🛠 Tech Stack</h2>
+ 
+<div align="center">
  
 **Languages**
  
@@ -63,71 +65,61 @@ taranvir = {
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
  
-**Core CS:** DSA · OOP · Operating Systems · Computer Networks · DBMS · System Design
+**Core CS**
+ 
+DSA · OOP · Operating Systems · Computer Networks · DBMS · System Design
+ 
+</div>
  
 ---
  
-## 🚀 Featured Projects
+<h2 align="center">🚀 Featured Projects</h2>
+ 
+<div align="center">
  
 | Project | What it does | Stack |
-|---|---|---|
+|:---|:---|:---|
 | 🏠 **[StayShare](https://github.com/TaranvirSingh009/STAYSHARE-MERN)** | Room booking with an optional room-sharing flow and JWT authentication | React (Vite), Express, MongoDB |
 | 📈 **Predictive Analytics Model** | Deep neural network for classification and regression, about 92% test accuracy | PyTorch, Pandas, NumPy, Matplotlib |
 | ❤️ **Heart Disease Risk Prediction** | Supervised classification on patient health data, evaluated with log loss | Python, scikit-learn |
 | 🎬 **Movie Recommendation System** | Content-based recommendations using Count Vectorization and Cosine Similarity | scikit-learn, Pandas, MovieLens |
 | 🍿 **Netflix Clone** | Full-stack streaming platform with JWT authentication and REST APIs | React, Node.js, Express, MongoDB |
  
+</div>
+ 
 ---
  
-## 🏅 Certifications
+<h2 align="center">🏅 Certifications</h2>
+ 
+<div align="center">
  
 ![AI-900](https://img.shields.io/badge/Microsoft-Azure_AI_Fundamentals_(AI--900)-0078D4?style=flat-square)
 ![AZ-900](https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-0078D4?style=flat-square)
 ![DP-900](https://img.shields.io/badge/Microsoft-Azure_Data_Fundamentals_(DP--900)-0078D4?style=flat-square)
  
+</div>
+ 
 ---
  
-## 📈 Coding Profiles
+<h2 align="center">📊 GitHub Contribution Graph</h2>
  
 <div align="center">
  
-[![LeetCode Stats](https://leetcard.jacoblin.cool/taranvirsingh009?theme=dark&font=baloo&ext=heatmap)](https://leetcode.com/u/taranvirsingh009/)
- 
-🔗 https://leetcode.com/u/taranvirsingh009/
- 
-🐙 https://github.com/TaranvirSingh009/
- 
-🟢 https://www.geeksforgeeks.org/profile/taranvirsuxjq
+<img src="https://raw.githubusercontent.com/TaranvirSingh009/TaranvirSingh009/output/snake.svg" width="100%" alt="Contribution snake" />
  
 </div>
  
 ---
  
-## 📊 GitHub Contribution Graph
- 
-![Contribution snake](https://raw.githubusercontent.com/TaranvirSingh009/TaranvirSingh009/output/snake.svg)
- 
----
- 
-## 🟢 GeeksforGeeks
+<h2 align="center">🔥 LeetCode</h2>
  
 <div align="center">
  
-[![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/taranvirsuxjq)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
- 
-</div>
- 
----
- 
-## 🔥 LeetCode Badges
- 
-<div align="center">
+<a href="https://leetcode.com/u/taranvirsingh009/"><img src="https://leetcard.jacoblin.cool/taranvirsingh009?theme=dark&font=baloo&ext=heatmap" alt="LeetCode stats" /></a>
  
 <a href="https://leetcode.com/u/taranvirsingh009/"><img src="./leetcode-milestones.png" width="100%" alt="LeetCode submission day and annual badges" /></a>
  
 <a href="https://leetcode.com/u/taranvirsingh009/"><img src="./leetcode-daily.png" width="100%" alt="18 LeetCode daily challenge badges from June 2025 to November 2026" /></a>
- 
-<br/><br/>
  
 [![Explore my LeetCode](https://img.shields.io/badge/Explore_my_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
  
@@ -135,13 +127,23 @@ taranvir = {
  
 ---
  
-## 🏅 Kaggle
+<h2 align="center">🟢 GeeksforGeeks</h2>
+ 
+<div align="center">
+ 
+<a href="https://www.geeksforgeeks.org/profile/taranvirsuxjq"><img src="https://gfgstatscard.vercel.app/taranvirsuxjq" alt="GeeksforGeeks stats" /></a>
+ 
+[![Explore my GeeksforGeeks](https://img.shields.io/badge/Explore_my_GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
+ 
+</div>
+ 
+---
+ 
+<h2 align="center">🏆 Kaggle</h2>
  
 <div align="center">
  
 <a href="https://www.kaggle.com/taranvirsingh000009"><img src="./kaggle-badges.png" width="100%" alt="12 Kaggle badges earned by Taranvir Singh" /></a>
- 
-<br/><br/>
  
 [![Explore my Kaggle](https://img.shields.io/badge/Explore_my_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/taranvirsingh000009)
  
@@ -149,12 +151,16 @@ taranvir = {
  
 ---
  
-## 🎯 Current Focus & Goals
+<h2 align="center">🎯 Current Focus & Goals</h2>
  
-- Advanced DSA: graphs, trees and heaps
-- Building real-world AI applications
-- Maintaining a 9+ CGPA
-- Landing a strong tech internship
+<div align="center">
+ 
+🌳 Advanced DSA: graphs, trees and heaps<br/>
+🤖 Building real-world AI applications<br/>
+📚 Maintaining a 9+ CGPA<br/>
+💼 Landing a strong tech internship
+ 
+</div>
  
 ---
  
