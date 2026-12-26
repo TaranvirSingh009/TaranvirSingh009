@@ -2,14 +2,14 @@
 
 <img src="./assets/hero.svg" width="100%" alt="Taranvir Singh, AI/ML and MERN Stack developer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-1d1636?style=for-the-badge&logo=github&logoColor=ffd27a)](https://github.com/TaranvirSingh009/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1d1636?style=for-the-badge&logo=linkedin&logoColor=ffd27a)](https://www.linkedin.com/in/taranvir-singh-211439323)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1d1636?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-1d1636?style=for-the-badge&logo=geeksforgeeks&logoColor=ffd27a)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
-[![Kaggle](https://img.shields.io/badge/Kaggle-1d1636?style=for-the-badge&logo=kaggle&logoColor=ffd27a)](https://www.kaggle.com/taranvirsingh000009)
-[![Email](https://img.shields.io/badge/Email-1d1636?style=for-the-badge&logo=gmail&logoColor=ffd27a)](mailto:taranvirsingh189@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TaranvirSingh009/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taranvir-singh-211439323)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/taranvirsingh000009)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taranvirsingh189@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=TaranvirSingh009&label=Profile%20Views&color=b9822f&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=TaranvirSingh009&label=Profile%20Views&color=2c5364&style=flat-square)
 
 > *"I don't just want to use technology. I want to build what others think is impossible."*
 
@@ -38,7 +38,36 @@ taranvir = {
 
 <div align="center">
 
-<img src="./assets/armoury.svg" width="100%" alt="Languages: Python, C++, Java, SQL; AI and data: PyTorch, scikit-learn, NumPy, Pandas, Matplotlib, Power BI; Web: React, Node.js, Express, Django, HTML5, CSS3; Databases: MongoDB, MySQL; Core CS: DSA, OOP, OS, Networks, DBMS, System Design" />
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+
+**AI & Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+
+**Web & Databases**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+
+**Core CS**
+
+DSA · OOP · Operating Systems · Computer Networks · DBMS · System Design
 
 </div>
 
@@ -48,15 +77,13 @@ taranvir = {
 
 <div align="center">
 
-<a href="https://github.com/TaranvirSingh009/STAYSHARE-MERN"><img src="./assets/q0.svg" width="100%" alt="StayShare: Room booking with optional room sharing and JWT authentication. Built with React (Vite), Express, MongoDB" /></a>
-
-<img src="./assets/q1.svg" width="100%" alt="Predictive Analytics Model: Deep neural network for classification and regression, ~92% test accuracy. Built with PyTorch, Pandas, NumPy, Matplotlib" />
-
-<img src="./assets/q2.svg" width="100%" alt="Heart Disease Risk Prediction: Supervised classification on patient health data, evaluated with log loss. Built with Python, scikit-learn" />
-
-<img src="./assets/q3.svg" width="100%" alt="Movie Recommendation System: Content-based, using Count Vectorization and Cosine Similarity. Built with scikit-learn, Pandas, MovieLens" />
-
-<img src="./assets/q4.svg" width="100%" alt="Netflix Clone: Full-stack streaming platform with JWT authentication and REST APIs. Built with React, Node.js, Express, MongoDB" />
+| Project | What it does | Stack |
+|:---|:---|:---|
+| 🏠 **[StayShare](https://github.com/TaranvirSingh009/STAYSHARE-MERN)** | Room booking with an optional room-sharing flow and JWT authentication | React (Vite), Express, MongoDB |
+| 📈 **Predictive Analytics Model** | Deep neural network for classification and regression, about 92% test accuracy | PyTorch, Pandas, NumPy, Matplotlib |
+| ❤️ **Heart Disease Risk Prediction** | Supervised classification on patient health data, evaluated with log loss | Python, scikit-learn |
+| 🎬 **Movie Recommendation System** | Content-based recommendations using Count Vectorization and Cosine Similarity | scikit-learn, Pandas, MovieLens |
+| 🍿 **Netflix Clone** | Full-stack streaming platform with JWT authentication and REST APIs | React, Node.js, Express, MongoDB |
 
 </div>
 
@@ -94,7 +121,7 @@ taranvir = {
 
 <a href="https://leetcode.com/u/taranvirsingh009/"><img src="./leetcode-daily.png" width="100%" alt="18 LeetCode daily challenge badges from June 2025 to November 2026" /></a>
 
-[![Explore my LeetCode](https://img.shields.io/badge/Explore_my_LeetCode-1d1636?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
+[![Explore my LeetCode](https://img.shields.io/badge/Explore_my_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
 
 </div>
 
@@ -106,7 +133,7 @@ taranvir = {
 
 <a href="https://www.geeksforgeeks.org/profile/taranvirsuxjq"><img src="https://gfgstatscard.vercel.app/taranvirsuxjq" alt="GeeksforGeeks stats" /></a>
 
-[![Explore my GeeksforGeeks](https://img.shields.io/badge/Explore_my_GeeksforGeeks-1d1636?style=for-the-badge&logo=geeksforgeeks&logoColor=ffd27a)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
+[![Explore my GeeksforGeeks](https://img.shields.io/badge/Explore_my_GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
 
 </div>
 
@@ -118,7 +145,7 @@ taranvir = {
 
 <a href="https://www.kaggle.com/taranvirsingh000009"><img src="./kaggle-badges.png" width="100%" alt="12 Kaggle badges earned by Taranvir Singh" /></a>
 
-[![Explore my Kaggle](https://img.shields.io/badge/Explore_my_Kaggle-1d1636?style=for-the-badge&logo=kaggle&logoColor=ffd27a)](https://www.kaggle.com/taranvirsingh000009)
+[![Explore my Kaggle](https://img.shields.io/badge/Explore_my_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/taranvirsingh000009)
 
 </div>
 
@@ -132,14 +159,6 @@ taranvir = {
 🤖 Building real-world AI applications<br/>
 📚 Maintaining a 9+ CGPA<br/>
 💼 Landing a strong tech internship
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<a href="https://taranvirsingh009.github.io/TaranvirSingh009/play.html"><img src="./assets/play.svg" width="100%" alt="Play Sand Serpent, my snake game" /></a>
 
 </div>
 
