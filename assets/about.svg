@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" role="img" aria-label="The traveller">
+<style>text{font-family:'Palatino Linotype',Palatino,Georgia,serif}.s{animation:tw 3s ease-in-out infinite}.p{animation:dr 9s linear infinite}.f{animation:fl 5s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}@keyframes dr{from{transform:translate(0,0);opacity:0}20%{opacity:1}to{transform:translate(260px,-70px);opacity:0}}@keyframes fl{50%{transform:translateY(-7px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="250" y="10" width="700" height="70" rx="35" fill="#161229" stroke="#c99a4b" stroke-width="2"/>
+<path d="M20 45H230M970 45H1180" stroke="#c99a4b" stroke-width="3"/>
+<path class="s" d="M245 33l12 12-12 12-12-12zM955 33l12 12-12 12-12-12z" fill="#ffc56b"/>
+<text x="600" y="57" text-anchor="middle" font-size="36" fill="#ffe9b8">The traveller</text></svg>
