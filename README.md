@@ -1,97 +1,147 @@
-# 👋 Hi, I'm Taranvir Singh
+<div align="center">
 
-🎓 **B.Tech CSE (AI & ML)** — Chitkara University  
-📅 **Graduating:** 2028  
-🚀 **Future AI Engineer | Problem Solver | Tech Builder**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Taranvir%20Singh&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20%E2%80%A2%20MERN%20Stack%20%E2%80%A2%20Problem%20Solver&descAlignY=58" width="100%" alt="Taranvir Singh, AI/ML and MERN Stack developer" />
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TaranvirSingh009/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taranvir-singh-211439323)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/taranvirsingh009/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/taranvirsingh000009)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:taranvirsingh189@gmail.com)
 
-> 💭 *"I don't just want to use technology — I want to build what others think is impossible."*
+![Profile Views](https://komarev.com/ghpvc/?username=TaranvirSingh009&label=Profile%20Views&color=2c5364&style=flat-square)
+
+> *"I don't just want to use technology. I want to build what others think is impossible."*
+
+</div>
 
 ---
 
 ## 🧠 About Me
 
-I’m a passionate Computer Science student specializing in **Artificial Intelligence & Machine Learning**, driven by curiosity and a strong desire to solve real-world problems using technology.  
+I'm a **B.Tech Computer Science (AI & ML)** student at **Chitkara University**, graduating in **2028**, with a **9.37 CGPA**.
 
-I enjoy breaking down complex challenges into logical solutions and continuously improving my problem-solving skills through DSA, competitive coding, and real-world project building. I believe consistency beats talent, and I focus daily on sharpening my technical and analytical thinking.
+I like taking a problem from raw data through feature engineering, training and evaluation to a working, interpretable result. My **MERN** experience lets me turn that work into end-to-end applications.
 
-**What defines me as a developer:**
-- Analytical thinker  
-- Fast learner  
-- Strong debugging mindset  
-- Optimization-focused coder  
-- Builder mentality  
+```python
+taranvir = {
+    "focus":    ["Machine Learning", "Deep Learning", "Full-Stack (MERN)"],
+    "learning": ["Docker", "TypeScript", "LangChain", "LangGraph", "RAG"],
+    "practice": "Data Structures & Algorithms on LeetCode",
+    "goal":     "Become an AI Engineer",
+}
+```
 
 ---
 
 ## 🛠 Tech Stack
 
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+**Languages**
 
-### 🌐 Development
-![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
-### 📊 Data & AI
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat&logo=Matplotlib&logoColor=black)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=flat&logo=powerbi&logoColor=black)
+**AI & Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square)
+
+**Web & Databases**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+
+**Core CS:** DSA · OOP · Operating Systems · Computer Networks · DBMS · System Design
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🏠 **[StayShare](https://github.com/TaranvirSingh009/STAYSHARE-MERN)** | Room booking with an optional room-sharing flow and JWT authentication | React (Vite), Express, MongoDB |
+| 📈 **Predictive Analytics Model** | Deep neural network for classification and regression, about 92% test accuracy | PyTorch, Pandas, NumPy, Matplotlib |
+| ❤️ **Heart Disease Risk Prediction** | Supervised classification on patient health data, evaluated with log loss | Python, scikit-learn |
+| 🎬 **Movie Recommendation System** | Content-based recommendations using Count Vectorization and Cosine Similarity | scikit-learn, Pandas, MovieLens |
+| 🍿 **Netflix Clone** | Full-stack streaming platform with JWT authentication and REST APIs | React, Node.js, Express, MongoDB |
+
+---
+
+## 🏅 Certifications
+
+![AI-900](https://img.shields.io/badge/Microsoft-Azure_AI_Fundamentals_(AI--900)-0078D4?style=flat-square)
+![AZ-900](https://img.shields.io/badge/Microsoft-Azure_Fundamentals_(AZ--900)-0078D4?style=flat-square)
+![DP-900](https://img.shields.io/badge/Microsoft-Azure_Data_Fundamentals_(DP--900)-0078D4?style=flat-square)
 
 ---
 
 ## 📈 Coding Profiles
 
-### 🔥 LeetCode
-![](https://leetcard.jacoblin.cool/taranvirsingh009?theme=dark&font=baloo&ext=heatmap)
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/taranvirsingh009?theme=dark&font=baloo&ext=heatmap)](https://leetcode.com/u/taranvirsingh009/)
 
 🔗 https://leetcode.com/u/taranvirsingh009/
 
+🐙 https://github.com/TaranvirSingh009/
 
-
-## 🧩 Developer Mindset
-
-✔ I focus on **writing efficient code, not just working code**  
-✔ I prioritize **logic before syntax**  
-✔ I enjoy **debugging as much as building**  
-✔ I believe strong fundamentals beat trendy frameworks  
-✔ I treat coding like a skill, not a subject  
+🟢 https://www.geeksforgeeks.org/profile/taranvirsuxjq
 
 ---
 
-## 🎯 Current Focus
+## 📊 GitHub Contribution Graph
 
-- Advanced DSA (Graphs, Trees, Heaps)
-- Machine Learning Projects
-- Real-world AI applications
-- Strengthening core CS fundamentals
+![Contribution snake](https://raw.githubusercontent.com/TaranvirSingh009/TaranvirSingh009/output/snake.svg)
 
 ---
 
-## 🏆 Goals
+## 🟢 GeeksforGeeks
 
-- 🎓 Maintain **9+ CGPA**
-- 💼 Crack top tech internships
-- 🤖 Build impactful AI systems
-- 🚀 Become industry-ready before graduation
+<div align="center">
 
----
+[![GeeksforGeeks Stats](https://gfgstatscard.vercel.app/taranvirsuxjq)](https://www.geeksforgeeks.org/profile/taranvirsuxjq)
 
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taranvir-singh-211439323)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:taranvirsingh189@gmail.com)
+</div>
 
 ---
 
-![Profile Views](https://komarev.com/ghpvc/?username=TaranvirSingh009&label=Profile%20Views&color=0e75b6&style=flat)
+## 🧪 Kaggle Lab
+
+<div align="center">
+
+[![My Kaggle lab](./kaggle-card.svg)](https://www.kaggle.com/taranvirsingh000009)
+
+</div>
+
+</div>
 
 ---
+
+## 🎯 Current Focus & Goals
+
+- Advanced DSA: graphs, trees and heaps
+- Building real-world AI applications
+- Maintaining a 9+ CGPA
+- Landing a strong tech internship
+
+---
+
+<div align="center">
 
 ⭐ **If you like my work, consider starring my repositories!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
+
+</div>
